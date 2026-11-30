@@ -1,0 +1,7 @@
+Transaction #####
+S & P job  #####
+
+This has been resubmited ### times for processing with no successful status.  Please raise this issue with the support team.  The resubmission will continue however but no more alerts with be sent out for this transaction or related job.
+
+Please verify Documaker is running 
+Check the Documaker Dashboard 
